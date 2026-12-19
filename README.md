@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏀 NBA Street V3 untuk Android
+# NBA Street V3 untuk Android
 
 **Port tidak resmi NBA Street V3 (Xbox) ke Android lewat rekompilasi statis.**
 Dibangun dengan XboxXBE-Recomp, Vulkan, dan SDL3.
