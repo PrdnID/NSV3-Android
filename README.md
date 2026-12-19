@@ -91,6 +91,7 @@ Klik tombol di atas, isi formulirnya, lalu kirim. Setelah disetujui pengembang, 
 | Perangkat | Chipset | RAM | Android | Versi App | Setelan | FPS | Status | Catatan |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Google Pixel 7a | Google Tensor G2 | 8 GB | - | - | 1080p / Ultra | 60 | ✅ Lancar | - |
+| Samsung A07 | Helio G99 | 4 | 16 | Terbaru | 720/Origina | 60 | ✅ Lancar | - |
 
 <!-- TEST-HP:END -->
 
