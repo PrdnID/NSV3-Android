@@ -1,6 +1,6 @@
 name: Tambah Hasil Test HP
 
-# Berjalan hanya saat pengembang memasang label "disetujui" pada issue "[Test HP]".
+# Berjalan hanya saat pengembang memasang label "disetujui" pada issue hasil test HP (yang berisi kolom "Perangkat").
 # Memasang label butuh izin triage/write, jadi pengunjung biasa tidak bisa memicunya.
 on:
   issues:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   tambah:
-    if: github.event.label.name == 'disetujui' && startsWith(github.event.issue.title, '[Test HP]')
+    if: github.event.label.name == 'disetujui' && contains(github.event.issue.body, '### Perangkat')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@v7
@@ -70,8 +70,4 @@ jobs:
             await github.rest.issues.createComment({
               owner, repo, issue_number: issue.number,
               body: 'Terima kasih! Hasil test kamu sudah ditambahkan ke README. 🏀',
-            });
-            await github.rest.issues.update({
-              owner, repo, issue_number: issue.number,
-              state: 'closed', state_reason: 'completed',
             });
