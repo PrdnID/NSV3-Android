@@ -55,7 +55,6 @@ Proyek ini membawa **NBA Street V3** versi Xbox ke Android dengan teknik **rekom
 
 - Disc **NBA Street V3 untuk Xbox (original)** resmi milik pribadi
 - **Region disc: NTSC-U/C** (Amerika Serikat dan Kanada)
-- File `default.xbe` hasil dump dari disc tersebut
 
 | Region disc | Negara | Didukung |
 | --- | --- | --- |
