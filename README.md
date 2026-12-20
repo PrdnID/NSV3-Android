@@ -22,7 +22,6 @@ Dibangun dengan XboxXBE-Recomp, Vulkan, dan SDL3.
 Proyek ini dikerjakan secara mandiri dan gratis. Kalau kamu terhibur dan ingin mendukung pengembangan selanjutnya, traktir pengembang lewat tautan di bawah ini. Dukungan sekecil apa pun sangat berarti.
 
 <br>
-<br>
 
 [![Support Sociabuzz](https://img.shields.io/badge/Support-Sociabuzz-ff6b35?style=for-the-badge)](https://sociabuzz.com/prdnid)
 
@@ -68,16 +67,6 @@ Proyek ini membawa **NBA Street V3** versi Xbox ke Android dengan teknik **rekom
 | PAL | Eropa&nbsp;dan&nbsp;Australia | ❌&nbsp;Belum |
 
 > Cara mengenali disc: versi NTSC-U/C memakai logo rating **ESRB** (huruf "E") dan tertulis **NTSC**, sedangkan versi PAL memakai logo rating **PEGI** dan tertulis **PAL**. Disc dari region lain tidak dijamin berjalan.
-
----
-
-## 🚀 Cara Pakai
-
-1. **Download** APK terbaru dari halaman [Releases](https://github.com/PrdnID/NSV3-Android/releases).
-2. **Install** APK di perangkat Android kamu (aktifkan *Install dari sumber tidak dikenal* bila diminta).
-3. **Siapkan `default.xbe`** dari disc resmi milik kamu.
-4. **Pilih file** `default.xbe` saat aplikasi pertama kali dibuka.
-5. Selesai, selamat bermain! 🏀
 
 ---
 
