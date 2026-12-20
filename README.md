@@ -9,8 +9,7 @@ Dibangun dengan XboxXBE-Recomp, Vulkan, dan SDL3.
 ![Unduh](https://img.shields.io/github/downloads/PrdnID/NSV3-Android/total?label=Unduh&style=for-the-badge&color=brightgreen&v=3)
 ![Rilis](https://img.shields.io/github/v/release/PrdnID/NSV3-Android?label=Rilis&style=for-the-badge&color=orange&v=3)
 
-[![Download](https://img.shields.io/badge/Download-APK%20Terbaru-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PrdnID/NSV3-Android/releases)
-[![Laporkan Bug](https://img.shields.io/badge/Laporkan-Bug-d73a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrdnID/NSV3-Android/issues)
+[![Unduh APK](https://img.shields.io/badge/UNDUH-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/PrdnID/NSV3-Android/releases) [![Lapor Bug](https://img.shields.io/badge/LAPOR-BUG-d73a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrdnID/NSV3-Android/issues)
 
 </div>
 
@@ -86,7 +85,7 @@ Proyek ini membawa **NBA Street V3** versi Xbox ke Android dengan teknik **rekom
 
 Hasil di bawah dikirim oleh pengguna dan sudah ditinjau pengembang.
 
-[![Kirim Tes Performa](https://img.shields.io/badge/Kirim%20Tes%20Performa-isi%20formulir-2ea44f?style=for-the-badge)](https://github.com/PrdnID/NSV3-Android/issues/new?template=hasil-test-hp.yml)
+[![Kirim Tes Performa](https://img.shields.io/badge/Kirim%20Tes-Performa-2ea44f?style=for-the-badge)](https://github.com/PrdnID/NSV3-Android/issues/new?template=hasil-test-hp.yml)
 
 Klik tombol di atas, isi formulirnya, lalu kirim. Setelah disetujui pengembang, perangkat kamu otomatis masuk ke tabel ini. Butuh akun GitHub gratis.
 
