@@ -125,6 +125,5 @@ Dibuat dengan ❤️ oleh [PrdnID](https://github.com/PrdnID)
 
 [![Facebook](https://img.shields.io/badge/Facebook-N%20Yoga%20P-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/nandayogapradana.pradana)
 [![Telegram](https://img.shields.io/badge/Telegram-PRDN%20ID-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/PrdnID)
-
 [![Gmail](https://img.shields.io/badge/Gmail-Prdn%20Studios-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Prdn.Studios@gmail.com)
 </div>
