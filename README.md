@@ -5,10 +5,9 @@
 **Port tidak resmi NBA Street V3 (Xbox) ke Android lewat rekompilasi statis.**
 Dibangun dengan XboxXBE-Recomp, Vulkan, dan SDL3.
 
-![Pengunjung](https://komarev.com/ghpvc/?username=PrdnID-NSV3-Android&label=Pengunjung&color=blue&style=for-the-badge)
-![Total Download](https://img.shields.io/github/downloads/PrdnID/NSV3-Android/total?label=Total%20Download&style=for-the-badge&color=brightgreen&v=2)
-![Versi Rilis](https://img.shields.io/github/v/release/PrdnID/NSV3-Android?label=Versi%20Rilis&style=for-the-badge&color=orange&v=2)
-![Lisensi](https://img.shields.io/github/license/PrdnID/NSV3-Android?label=Lisensi&style=for-the-badge)
+![Dilihat](https://komarev.com/ghpvc/?username=PrdnID-NSV3-Android&label=Dilihat&color=blue&style=for-the-badge)
+![Unduh](https://img.shields.io/github/downloads/PrdnID/NSV3-Android/total?label=Unduh&style=for-the-badge&color=brightgreen&v=3)
+![Rilis](https://img.shields.io/github/v/release/PrdnID/NSV3-Android?label=Rilis&style=for-the-badge&color=orange&v=3)
 
 [⬇️ Download](https://github.com/PrdnID/NSV3-Android/releases) •
 [🐞 Laporkan Bug](https://github.com/PrdnID/NSV3-Android/issues)
@@ -21,7 +20,7 @@ Dibangun dengan XboxXBE-Recomp, Vulkan, dan SDL3.
 
 Proyek ini dikerjakan secara mandiri dan gratis. Kalau kamu terhibur dan ingin mendukung pengembangan selanjutnya, traktir pengembang lewat tautan di bawah ini. Dukungan sekecil apa pun sangat berarti.
 
-[![Support di Sociabuzz](https://img.shields.io/badge/Support%20Pengembang-Sociabuzz-ff6b35?style=for-the-badge)](https://sociabuzz.com/prdnid)
+[![Support Sociabuzz](https://img.shields.io/badge/Support-Sociabuzz-ff6b35?style=for-the-badge)](https://sociabuzz.com/prdnid)
 
 Dukungan lain yang tidak kalah membantu: beri ⭐ pada repo ini, laporkan bug, dan bagikan hasil tes HP kamu.
 
@@ -118,4 +117,8 @@ Saat membuka issue, sertakan:
 <div align="center">
 
 Dibuat dengan ❤️ oleh [PrdnID](https://github.com/PrdnID)
+
+[![Facebook](https://img.shields.io/badge/FB-N%20Yoga%20P-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/nandayogapradana.pradana)
+[![Telegram](https://img.shields.io/badge/Tele-PrdnID-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/PrdnID)
+[![Gmail](https://img.shields.io/badge/Gmail-Prdn%20Studios-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Prdn.Studios@gmail.com)
 </div>
