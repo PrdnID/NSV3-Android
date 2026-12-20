@@ -23,8 +23,6 @@ Proyek ini dikerjakan secara mandiri dan gratis. Kalau kamu terhibur dan ingin m
 
 [![Support di Sociabuzz](https://img.shields.io/badge/Support%20Pengembang-Sociabuzz-ff6b35?style=for-the-badge)](https://sociabuzz.com/prdnid)
 
-👉 **https://sociabuzz.com/prdnid**
-
 Dukungan lain yang tidak kalah membantu: beri ⭐ pada repo ini, laporkan bug, dan bagikan hasil tes HP kamu.
 
 ---
@@ -47,7 +45,7 @@ Proyek ini membawa **NBA Street V3** versi Xbox ke Android dengan teknik **rekom
 | Arsitektur | ARM64 (arm64-v8a) | ARM64 (arm64-v8a) |
 | Grafis | Vulkan 1.1 | Vulkan 1.3 |
 | RAM | 4 GB | 6 GB atau lebih |
-| Chipset | Snapdragon 700-series / setara | Snapdragon 8-series / Dimensity 8000+ / setara |
+| Chipset | Helio G99 / Snapdragon 732G / setara | Tensor G2 / Dimensity 8100 / Snapdragon 7 Gen 3 / Setara|
 | Penyimpanan kosong | 2 GB | 4 GB |
 | Kontrol | Layar sentuh | Gamepad Bluetooth / USB |
 
@@ -55,7 +53,6 @@ Proyek ini membawa **NBA Street V3** versi Xbox ke Android dengan teknik **rekom
 
 - Disc **NBA Street V3 untuk Xbox (original)** resmi milik pribadi
 - **Region disc: NTSC-U/C** (Amerika Serikat dan Kanada)
-- File `default.xbe` hasil dump dari disc tersebut
 
 | Region disc | Negara | Didukung |
 | --- | --- | --- |
@@ -121,7 +118,4 @@ Saat membuka issue, sertakan:
 <div align="center">
 
 Dibuat dengan ❤️ oleh [PrdnID](https://github.com/PrdnID)
-
-[☕ Support Pengembang](https://sociabuzz.com/prdnid)
-
 </div>
